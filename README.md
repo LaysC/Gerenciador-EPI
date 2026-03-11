@@ -1,40 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+$readmeContent = @'
+# 🛡️ Controle de Estoque de EPI's v3.0
 
-## Getting Started
+Aplicação moderna para gestão técnica de Equipamentos de Proteção Individual, desenvolvida para a disciplina de **Sistemas para Internet**. O projeto utiliza as tecnologias mais recentes do ecossistema React para garantir performance, segurança e uma experiência de usuário (UX) de alto nível.
 
-First, run the development server:
+## 🚀 Diferenciais Técnicos (Foco na Avaliação)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. React 19 + Hook `use()`
+Este projeto implementa o novo hook **`use()`** do React 19 para consumo de APIs. 
+- **Suspense Integration:** A listagem de dados é envolvida em um componente `<Suspense>`, permitindo que a interface exiba um estado de carregamento elegante enquanto a Promise da API é resolvida.
+- **Data Fetching:** Abordagem moderna que substitui o tradicional padrão `useEffect + useState` para leitura de dados.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. API de Persistência Local
+Desenvolvida utilizando **Next.js API Routes**, a aplicação possui um back-end funcional:
+- **CRUD Completo:** Suporte aos métodos `GET` (leitura), `POST` (criação), `PUT` (edição) e `DELETE` (exclusão).
+- **Banco de Dados JSON:** Persistência de dados em arquivo local `data.json`, garantindo que as informações não sejam perdidas ao atualizar a página.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+### 3. Inteligência de Negócio e UX
+- **Validação Automática:** O sistema calcula em tempo real se um EPI está **Válido** ou **Expirado**, comparando a data de validade com a data atual do sistema.
+- **Tooltip Informativo (Pop-up):** Ao passar o mouse sobre o número do C.A., um popup técnico explica o significado do Certificado de Aprovação.
+- **Dark Mode Nativo:** Interface adaptável para ambientes de baixa luminosidade, com transição suave de cores.
+- **Design de Elite:** Uso de sombras suaves, cantos arredondados e gradientes modernos.
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+## 🛠️ Tecnologias Utilizadas
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+* **Framework:** Next.js 15 (App Router / Pages API)
+* **Biblioteca:** React 19
+* **Estilização:** Tailwind CSS
+* **Persistência:** JSON Local API
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Como Rodar o Projeto
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+1. **Instale as dependências:**
+   ```bash
+   npm install
