@@ -1,4 +1,3 @@
-$readmeContent = @'
 # 🛡️ Controle de Estoque de EPI's v3.0
 
 Aplicação moderna para gestão técnica de Equipamentos de Proteção Individual, desenvolvida para a disciplina de **Sistemas para Internet**. O projeto utiliza as tecnologias mais recentes do ecossistema React para garantir performance, segurança e uma experiência de usuário (UX) de alto nível.
